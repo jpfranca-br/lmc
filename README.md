@@ -4,6 +4,13 @@ This project digitally replicates the process of recording data in the Fuel Move
 
 Developed as the final project for the *Blockchain and Smart Contracts for Digital Transformation* course, this dApp is part of the **Master in Digital Transformation** program at PUC-Rio. It demonstrates the integration of decentralized technologies for compliance and record-keeping.  
 
+## TL;DR
+
+- **What it is:** a proof-of-concept dApp that records Brazil's fuel station logbook (*Livro de Movimentação de Combustíveis*, LMC) on a smart contract on the Sepolia testnet. It was the final project of PUC-Rio's Blockchain course.
+- **Try it:** [lmc.jpfranca.com](https://lmc.jpfranca.com/). You need a wallet such as MetaMask on the Sepolia network.
+- **See the contract:** [on Sepolia Etherscan](https://sepolia.etherscan.io/address/0x7F7AB656FB7b75C8f7d27e05f272C39698e10110). The source is in `source/contractSourceCode.sol`.
+- **Run the front end locally:** serve the repo folder (for example `python -m http.server`) and open `index.html`.
+
 ---
 
 ## Explore the Project  
